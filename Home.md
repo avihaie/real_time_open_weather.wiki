@@ -3,7 +3,7 @@ Access current weather data for any location on Earth including over 200,000
 cities!
 
 Current weather is frequently updated based on global models and data from more
-than 40,000 weather stations
+than 40,000 weather stations.
 
 This app is Implemented in Python v3.6.
 
