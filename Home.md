@@ -1,6 +1,11 @@
 # **Welcome to the real_time_open_weather wiki!**
+Access current weather data for any location on Earth including over 200,000
+cities!
 
-Implemented in Python v3.6.
+Current weather is frequently updated based on global models and data from more
+than 40,000 weather stations
+
+This app is Implemented in Python v3.6.
 
 There is 2 way's to use this app :
 1) You can either call the current_city_weather.py module and get the real-time data via another python module.
